@@ -1,0 +1,8 @@
+title: Business Tycoon
+description: Jeu de gestion — pilote privé
+lang: fr
+theme: minima
+plugins:
+  - jekyll-relative-links
+relative_links:
+  enabled: true
